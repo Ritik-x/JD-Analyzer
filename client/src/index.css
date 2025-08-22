@@ -1,0 +1,8 @@
+@import "tailwindcss";
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
+
+* {
+  cursor: none;
+}
